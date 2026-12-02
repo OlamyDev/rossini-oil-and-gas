@@ -189,8 +189,8 @@ export default function Home() {
 
       {/* ---------------- Sectors ---------------- */}
       <div className="border-b border-line bg-white" aria-label="Sectors we support">
-        <div className="shell grid gap-5 py-7 md:grid-cols-[13rem_1fr] md:gap-12">
-          <p className="text-[0.66rem] font-extrabold uppercase tracking-[0.12em] text-gold-ink">
+        <div className="shell flex flex-col gap-4 py-6 md:flex-row md:items-center md:gap-10">
+          <p className="flex-none text-[0.66rem] font-extrabold uppercase tracking-[0.12em] text-gold-ink">
             Sectors we support
           </p>
           <div className="flex flex-wrap gap-2">
