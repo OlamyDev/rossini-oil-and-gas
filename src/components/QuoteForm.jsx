@@ -21,12 +21,12 @@ export default function QuoteForm({ compact = false, title = 'Ask for a quote', 
   if (sent) {
     return (
       <div className={`quote-card ${compact ? '' : 'p-8'}`} aria-live="polite">
-        <div className="grid h-12 w-12 place-items-center rounded bg-gold/20 text-gold-ink">
-          <Icon name="check" size={26} strokeWidth={2.4} />
+        <div className="grid h-12 w-12 place-items-center rounded-full bg-gold/15 text-gold-ink">
+          <Icon name="check" size={24} strokeWidth={2.2} />
         </div>
-        <h3 className="mt-5 text-2xl">Thank you, {values.name.split(' ')[0] || 'there'}.</h3>
-        <p className="mt-3 text-sm leading-relaxed text-muted">
-          This preview has no email connected yet, so nothing was sent.
+        <h3 className="mt-5 text-[1.6rem]">Thanks, {values.name.split(' ')[0] || 'there'}.</h3>
+        <p className="mt-3 text-[0.95rem] leading-relaxed text-muted">
+          This preview isn't connected to email yet, so your message wasn't sent.
         </p>
         <button
           type="button"
@@ -36,7 +36,7 @@ export default function QuoteForm({ compact = false, title = 'Ask for a quote', 
             setSent(false)
           }}
         >
-          Send another request
+          Send another message
         </button>
       </div>
     )
@@ -44,18 +44,13 @@ export default function QuoteForm({ compact = false, title = 'Ask for a quote', 
 
   return (
     <form className={`quote-card ${compact ? '' : 'p-8'}`} onSubmit={submit} aria-labelledby={`${id}-title`}>
-      <div className="mb-4 flex items-start justify-between gap-4">
-        <div>
-          <h3 id={`${id}-title`} className="text-xl leading-tight sm:text-[1.35rem]">
-            {title}
-          </h3>
-          <p className="mt-1 text-[0.8rem] leading-snug text-muted">
-            Tell us what the job is. We will reply with what we can do.
-          </p>
-        </div>
-        <span className="flex-none rounded border border-gold/30 bg-gold/15 px-2.5 py-1 text-[0.6rem] font-extrabold uppercase tracking-[0.14em] text-gold-ink">
-          24/7
-        </span>
+      <div className="mb-5">
+        <h3 id={`${id}-title`} className="text-[1.45rem] leading-tight">
+          {title}
+        </h3>
+        <p className="mt-2 text-[0.92rem] leading-relaxed text-muted">
+          Tell us about the job and we'll get back to you.
+        </p>
       </div>
 
       <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
@@ -158,14 +153,13 @@ export default function QuoteForm({ compact = false, title = 'Ask for a quote', 
         </div>
       </div>
 
-      <button type="submit" className="btn btn-gold btn-block mt-4">
-        Send enquiry
+      <button type="submit" className="btn btn-dark mt-5 w-full">
+        Send message
         <Icon name="arrow-up-right" />
       </button>
 
-      <p className="mt-3 flex items-center gap-2 text-[0.72rem] text-muted">
-        <Icon name="shield" size={14} className="flex-none text-gold-ink" />
-        We use these details only to answer your enquiry.
+      <p className="mt-3 text-[0.78rem] leading-relaxed text-muted">
+        We'll only use your details to reply to this enquiry.
       </p>
     </form>
   )

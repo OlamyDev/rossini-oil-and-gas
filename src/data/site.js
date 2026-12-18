@@ -4,9 +4,9 @@ export const contact = {
   whatsapp: 'https://wa.me/447771921072',
   email: 'info@rossinioilandgas.com',
   emailHref: 'mailto:info@rossinioilandgas.com',
-  hours: 'Mon–Fri, 09:00–19:00',
+  hours: 'Monday to Friday, 09:00 to 19:00',
   location: 'United Kingdom',
-  response: 'Available 24/7',
+  response: 'We answer 24/7',
 }
 
 export const nav = [
@@ -18,12 +18,12 @@ export const nav = [
 ]
 
 export const sectors = [
-  'Oil & gas',
-  'Refining & processing',
+  'Oil and gas',
+  'Refining and processing',
   'Pipelines',
   'Industrial construction',
   'Fabrication',
-  'Shutdowns & maintenance',
+  'Shutdowns and maintenance',
   'Equipment rental',
 ]
 
@@ -39,25 +39,25 @@ export const services = [
     slug: 'petroleum-industry',
     title: 'Petroleum Industry',
     icon: 'droplet',
-    image: '/images/service-petroleum.jpg',
-    blurb: 'Production and processing support, pipelines and shutdown work.',
+    image: './images/service-petroleum.jpg',
+    blurb: 'Support for production sites, processing facilities, pipelines and shutdown work.',
     intro:
-      'We support petroleum operations at the production and processing end — plants, flowlines and the work that keeps them running.',
+      'We support petroleum operations at the production and processing end: plants, flowlines and the work that keeps them running.',
     points: [
       'Production and processing facilities',
       'Pipelines and flowlines',
       'Shutdown and maintenance work',
-      'Pressure testing and pre-commissioning',
+      'Pressure testing and pre commissioning',
     ],
   },
   {
     slug: 'petroleum-and-gas',
-    title: 'Petroleum & Gas',
+    title: 'Petroleum and Gas',
     icon: 'flame',
-    image: '/images/service-equipment.jpg',
-    blurb: 'Gas processing and distribution support.',
+    image: './images/service-equipment.jpg',
+    blurb: 'Hands on support for gas processing, compression and distribution work.',
     intro:
-      'Work on gas facilities, compression and pipelines. We can supply the people and equipment for a defined scope.',
+      'We work on gas facilities, compression and pipelines. We can supply the people and equipment for a defined scope.',
     points: [
       'Gas processing and treatment',
       'Compression equipment',
@@ -69,10 +69,10 @@ export const services = [
     slug: 'industrial-construction',
     title: 'Industrial Construction',
     icon: 'factory',
-    image: '/images/service-construction.jpg',
-    blurb: 'Structural, civil and fabrication work for plants and yards.',
+    image: './images/service-construction.jpg',
+    blurb: 'Structural, civil and fabrication work for plants, yards and industrial sites.',
     intro:
-      'Construction work for industrial sites, from steel and concrete through to fabrication and site supervision.',
+      'We handle construction work for industrial sites, from steel and concrete through to fabrication and site supervision.',
     points: [
       'Structural steel',
       'Civil and concrete work',
@@ -84,10 +84,10 @@ export const services = [
     slug: 'mechanical-service',
     title: 'Mechanical Service',
     icon: 'wrench',
-    image: '/images/service-mechanical.jpg',
-    blurb: 'Installation, maintenance and repair of plant, piping and rotating equipment.',
+    image: './images/service-mechanical.jpg',
+    blurb: 'Installation, maintenance and repairs for plant, piping and rotating equipment.',
     intro:
-      'Mechanical work on site — installation, planned maintenance and repairs when something stops working.',
+      'We do mechanical work on site: installation, planned maintenance and repairs when something stops working.',
     points: [
       'Piping and installation',
       'Rotating equipment',
@@ -99,9 +99,10 @@ export const services = [
     slug: 'material-engineering',
     title: 'Material Engineering',
     icon: 'layers',
-    image: '/images/service-material.jpg',
-    blurb: 'Material specification, sourcing and inspection.',
-    intro: 'Help with choosing, sourcing and checking materials against what the job needs.',
+    image: './images/service-material.jpg',
+    blurb: 'Help with choosing, sourcing and checking materials for the job.',
+    intro:
+      'We help with choosing, sourcing and checking materials against what the job needs.',
     points: [
       'Specification',
       'Sourcing and suppliers',
@@ -113,10 +114,10 @@ export const services = [
     slug: 'equipment-rental',
     title: 'Equipment Rental',
     icon: 'package',
-    image: '/images/service-generator.jpg',
-    blurb: 'Power, air, welding, testing and surface preparation equipment.',
+    image: './images/service-generator.jpg',
+    blurb: 'Power, air, welding, testing and surface preparation equipment for site work.',
     intro:
-      'Rental equipment for oilfields, yards, pipelines and maintenance work, added in stages.',
+      'We rent out equipment for oilfields, yards, pipelines and maintenance work. The fleet is being added in stages.',
     points: [
       'Generators and compressors',
       'Welding machines',
@@ -133,11 +134,11 @@ export const stages = [
     tab: 'Stage 1',
     title: 'Core Fleet',
     summary:
-      'Generators, compressors, welders, test pumps, light towers and blasting equipment. These are the items used across most oilfields, yards and shutdowns.',
+      'Generators, compressors, welders, test pumps, light towers and blasting equipment. These are the items most sites ask for first.',
     chips: [
-      'Diesel generators · 50–250 kVA',
-      'Diesel compressors · 185–750 CFM',
-      'Engine-driven welders · 300–500 A',
+      'Diesel generators (50 to 250 kVA)',
+      'Diesel compressors (185 to 750 CFM)',
+      'Engine driven welders (300 to 500 A)',
       'Hydrostatic test pumps',
       'Mobile light towers',
       'Sandblasting equipment',
@@ -150,7 +151,7 @@ export const stages = [
     tab: 'Stage 1A',
     title: 'General Rental & Site Support',
     summary:
-      'Pumps, lifts, welding accessories, site cabins and sanitation. Added after the core fleet so a site can be equipped from one place.',
+      'Pumps, lifts, welding accessories, site cabins and sanitation. The next layer, so a site can be equipped from one place.',
     chips: [
       'Dewatering pumps',
       'Submersible pumps',
@@ -158,7 +159,7 @@ export const stages = [
       'TIG welding machines',
       'Welding accessories',
       'Forklifts',
-      '5-ton rough-terrain forklift',
+      '5 ton rough terrain forklift',
       'Scissor lifts',
       'Boom lifts',
       'Scaffolding systems',
@@ -168,7 +169,7 @@ export const stages = [
       'Site cabins',
       'Portable toilets & sanitation',
     ],
-    note: 'For construction, shutdowns, camps and general site support.',
+    note: 'Useful on construction jobs, shutdowns, camps and general site support.',
   },
   {
     id: 'stage-2',
@@ -176,7 +177,7 @@ export const stages = [
     tab: 'Stage 2',
     title: 'Specialist Oilfield Equipment',
     summary:
-      'Fishing and downhole tools, drill pipe, casing running tools, mud systems, solids control and well testing. Added when customers and partners justify them.',
+      'Fishing and downhole tools, drill pipe, casing running tools, mud systems, solids control and well testing. Added when the work calls for it.',
     chips: [
       'Fishing tools',
       'Downhole tools',
@@ -197,9 +198,9 @@ export const stages = [
     id: 'stage-3',
     num: '03',
     tab: 'Stage 3',
-    title: 'Full-Service Packages',
+    title: 'Full Service Packages',
     summary:
-      'A contract can cover equipment, people, maintenance, spares and standby cover rather than bare hire.',
+      'A contract can cover equipment, people, maintenance, spares and standby cover, not just the hire itself.',
     chips: [
       'Tools and equipment',
       'Personnel',
@@ -208,7 +209,7 @@ export const stages = [
       'Operational support',
       'Standby equipment',
     ],
-    note: 'Tell us what the job needs and we will price the package.',
+    note: 'Tell us what the job needs and we will price the package around it.',
   },
 ]
 

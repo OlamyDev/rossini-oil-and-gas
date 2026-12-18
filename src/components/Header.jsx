@@ -23,10 +23,10 @@ export default function Header() {
 
   return (
     <header className="site-header" data-scrolled={scrolled}>
-      <div className="shell relative">
+      <div className="nav-wrap relative">
         <div className="nav-shell">
-          <Link to="/" className="brand flex-none" aria-label="Rossini Oil & Gas — home">
-            <img src="/images/logo.png" alt="Rossini Oil & Gas" width="1134" height="403" />
+          <Link to="/" className="brand flex-none" aria-label="Rossini Oil and Gas home">
+            <img src="./images/logo.png" alt="Rossini Oil and Gas" width="1134" height="403" />
           </Link>
 
           <nav className="ml-auto hidden items-center gap-7 lg:flex" aria-label="Main navigation">
@@ -43,13 +43,12 @@ export default function Header() {
             ))}
           </nav>
 
-          <div className="hidden items-center gap-4 lg:flex">
-            <a href={contact.phoneHref} className="flex items-center gap-2 text-[0.82rem] font-extrabold text-ink">
-              <Icon name="phone" size={15} className="text-gold-ink" />
+          <div className="hidden items-center gap-5 lg:flex">
+            <a href={contact.phoneHref} className="text-[0.9rem] font-medium text-ink/75 transition hover:text-ink">
               {contact.phone}
             </a>
-            <Link to="/contact" className="btn btn-gold btn-sm">
-              Get a quote
+            <Link to="/contact" className="btn btn-dark btn-sm">
+              Talk to us
               <Icon name="arrow-up-right" />
             </Link>
           </div>
@@ -68,7 +67,7 @@ export default function Header() {
 
         <div
           id="mobile-nav"
-          className={`absolute inset-x-0 top-[calc(100%+0.5rem)] rounded border border-line bg-white p-3 transition duration-300 lg:hidden ${
+          className={`absolute inset-x-0 top-[calc(100%+0.75rem)] rounded-[1.5rem] border border-line bg-white p-3 shadow-[0_24px_60px_-30px_rgba(8,19,33,0.35)] transition duration-300 lg:hidden ${
             open ? 'visible translate-y-0 opacity-100' : 'invisible -translate-y-2 opacity-0'
           }`}
         >
@@ -87,12 +86,11 @@ export default function Header() {
             ))}
           </nav>
           <div className="mt-2 grid gap-2 border-t border-line pt-3">
-            <a href={contact.phoneHref} className="flex items-center gap-2 px-4 py-2 text-sm font-extrabold text-ink">
-              <Icon name="phone" size={16} className="text-gold-ink" />
+            <a href={contact.phoneHref} className="px-4 py-2 text-sm font-medium text-ink">
               {contact.phone}
             </a>
-            <Link to="/contact" className="btn btn-gold">
-              Get a quote
+            <Link to="/contact" className="btn btn-dark">
+              Talk to us
               <Icon name="arrow-up-right" />
             </Link>
           </div>

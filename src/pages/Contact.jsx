@@ -29,27 +29,27 @@ export default function Contact() {
   return (
     <>
       <PageMeta
-        title="Contact — Rossini Oil & Gas"
-        description="Talk to Rossini Oil & Gas about petroleum services, industrial construction, mechanical work, material engineering or equipment rental."
+        title="Contact | Rossini Oil and Gas"
+        description="Talk to Rossini Oil and Gas about petroleum services, industrial construction, mechanical work, material engineering or equipment rental."
       />
 
       <PageHero
-        image="/images/about-platform.jpg"
+        image="./images/about-platform.jpg"
         current="Contact"
         eyebrow="Contact"
         title="Contact us."
-        lede="Send the scope, site and dates. We will reply with what we can do and who to talk to."
+        lede="Send the scope, site and dates. We will get back to you with what we can do."
       />
 
       <section className="section bg-white">
         <div className="shell grid items-start gap-12 lg:grid-cols-[0.85fr_1.15fr] lg:gap-16">
           <Reveal>
-            <p className="eyebrow">Direct lines</p>
-            <h2 className="text-[clamp(1.8rem,3.2vw,2.5rem)]">
-              <TwoLine first="Call or" second="email." />
+            <p className="eyebrow">Get in touch</p>
+            <h2 className="text-[clamp(2rem,3.6vw,2.8rem)]">
+              <TwoLine first="Call or" second="send a note." />
             </h2>
-            <p className="mt-4 max-w-[44ch] leading-relaxed text-muted">
-              For operational matters, the phone is the fastest way to reach us.
+            <p className="mt-4 max-w-[30rem] text-[1rem] leading-relaxed text-muted">
+              If it is urgent, call. For scopes, drawings and equipment lists, email is easier.
             </p>
 
             <div className="mt-8 grid gap-3">
@@ -61,13 +61,11 @@ export default function Contact() {
                   <Icon name="phone" size={20} />
                 </span>
                 <span>
-                  <span className="block text-[0.62rem] font-extrabold uppercase tracking-[0.14em] text-muted">
-                    Phone
-                  </span>
-                  <span className="mt-1 block text-[0.95rem] font-extrabold text-ink">
+                  <span className="block text-[0.84rem] text-muted">Phone</span>
+                  <span className="mt-1 block text-[1rem] font-medium text-ink">
                     {contact.phone}
                   </span>
-                  <span className="mt-1 block text-[0.8rem] text-muted">
+                  <span className="mt-1 block text-[0.86rem] text-muted">
                     {contact.response}
                   </span>
                 </span>
@@ -81,13 +79,11 @@ export default function Contact() {
                   <Icon name="mail" size={20} />
                 </span>
                 <span>
-                  <span className="block text-[0.62rem] font-extrabold uppercase tracking-[0.14em] text-muted">
-                    Email
-                  </span>
-                  <span className="mt-1 block break-all text-[0.95rem] font-extrabold text-ink">
+                  <span className="block text-[0.84rem] text-muted">Email</span>
+                  <span className="mt-1 block break-all text-[1rem] font-medium text-ink">
                     {contact.email}
                   </span>
-                  <span className="mt-1 block text-[0.8rem] text-muted">
+                  <span className="mt-1 block text-[0.86rem] text-muted">
                     Best for drawings, lists and scopes.
                   </span>
                 </span>
@@ -98,13 +94,11 @@ export default function Contact() {
                   <Icon name="clock" size={20} />
                 </span>
                 <span>
-                  <span className="block text-[0.62rem] font-extrabold uppercase tracking-[0.14em] text-muted">
-                    Office hours
-                  </span>
-                  <span className="mt-1 block text-[0.95rem] font-extrabold text-ink">
+                  <span className="block text-[0.84rem] text-muted">Office hours</span>
+                  <span className="mt-1 block text-[1rem] font-medium text-ink">
                     {contact.hours}
                   </span>
-                  <span className="mt-1 block text-[0.8rem] text-muted">
+                  <span className="mt-1 block text-[0.86rem] text-muted">
                     New enquiries are answered the next working day.
                   </span>
                 </span>
@@ -115,13 +109,11 @@ export default function Contact() {
                   <Icon name="globe" size={20} />
                 </span>
                 <span>
-                  <span className="block text-[0.62rem] font-extrabold uppercase tracking-[0.14em] text-muted">
-                    Coverage
+                  <span className="block text-[0.84rem] text-muted">Coverage</span>
+                  <span className="mt-1 block text-[1rem] font-medium text-ink">
+                    {contact.location}, projects on site
                   </span>
-                  <span className="mt-1 block text-[0.95rem] font-extrabold text-ink">
-                    {contact.location} · projects on site
-                  </span>
-                  <span className="mt-1 block text-[0.8rem] text-muted">
+                  <span className="mt-1 block text-[0.86rem] text-muted">
                     Share the location and we will confirm coverage.
                   </span>
                 </span>

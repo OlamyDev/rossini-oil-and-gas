@@ -11,16 +11,16 @@ export default function Services() {
   return (
     <>
       <PageMeta
-        title="Services — Rossini Oil & Gas"
+        title="Services | Rossini Oil and Gas"
         description="Petroleum industry, petroleum and gas, industrial construction, mechanical service, material engineering and oilfield equipment rental."
       />
 
       <PageHero
-        image="/images/service-mechanical.jpg"
+        image="./images/service-mechanical.jpg"
         current="Services"
         eyebrow="What we do"
         title="Our services."
-        lede="We offer six service lines. We can take one of them or the whole scope."
+        lede="Six service lines, one team. Bring us in for a single job or the wider scope."
       />
 
       <section className="section bg-white">
@@ -30,9 +30,8 @@ export default function Services() {
               <a
                 key={service.slug}
                 href={`#${service.slug}`}
-                className="inline-flex items-center gap-2 rounded border border-line bg-cream-2 px-4 py-2 text-[0.78rem] font-bold text-ink transition hover:border-gold hover:bg-gold/15"
+                className="inline-flex items-center gap-2 rounded-full border border-line bg-white px-4 py-2 text-[0.86rem] font-medium text-ink transition hover:border-gold/60"
               >
-                <Icon name={service.icon} size={15} className="text-gold-ink" />
                 {service.title}
               </a>
             ))}
@@ -60,24 +59,15 @@ export default function Services() {
                   </Reveal>
 
                   <Reveal delay={80}>
-                    <p className="eyebrow">
-                      Service {String(index + 1).padStart(2, '0')}
+                    <p className="text-sm font-medium text-muted">
+                      {String(index + 1).padStart(2, '0')}
                     </p>
-                    <h2 className="text-[clamp(1.8rem,3.2vw,2.6rem)]">{service.title}</h2>
-                    <p className="mt-5 max-w-[52ch] leading-relaxed text-muted">{service.intro}</p>
+                    <h2 className="mt-3 text-[clamp(2rem,3.6vw,3rem)]">{service.title}</h2>
+                    <p className="mt-5 max-w-[34rem] text-[1rem] leading-relaxed text-muted">{service.intro}</p>
 
-                    <ul className="mt-6 grid gap-2.5 sm:grid-cols-2">
+                    <ul className="mt-6 grid gap-x-6 gap-y-3 sm:grid-cols-2">
                       {service.points.map((point) => (
-                        <li
-                          key={point}
-                          className="flex items-start gap-2.5 text-[0.86rem] font-semibold"
-                        >
-                          <Icon
-                            name="check"
-                            size={15}
-                            strokeWidth={2.4}
-                            className="mt-0.5 flex-none text-gold-ink"
-                          />
+                        <li key={point} className="border-t border-line pt-3 text-[0.94rem] text-body">
                           {point}
                         </li>
                       ))}
@@ -107,7 +97,7 @@ export default function Services() {
 
       <CtaBand
         title={<TwoLine first="Not sure what" second="you need?" />}
-        text="Describe the job. We will tell you which services apply and what we can do."
+        text="Tell us about the job. We will help you work out the right scope."
       />
     </>
   )
